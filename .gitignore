@@ -22,5 +22,9 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
-docs/質問リスト.md
-docs/設計書.md
+# 手元だけの資料（研修資料の書き写しや古い下書き、作業用のメモ）
+docs/archive/
+docs/作業ガイド.md
+docs/クラス図.md
+docs/クラス図.png
+docs/役割図.png
